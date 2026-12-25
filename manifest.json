@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "sequence": 27,
-  "published": "2026-11-28T05:25:01Z",
+  "sequence": 28,
+  "published": "2026-12-25T18:16:09Z",
   "note": "pack 0.4.0",
   "launcher": {
-    "version": "1.2.2",
-    "url": "https://github.com/gabereels1/brothers-pack/releases/download/launcher-1.2.2/BrothersPack.exe",
-    "sha256": "b2fc01d97cff11f3720772b22087d878b10140a453e5bfcbb9fc484fc13a5595",
-    "size": 8454656
+    "version": "1.2.3",
+    "url": "https://github.com/gabereels1/brothers-pack/releases/download/launcher-1.2.3/BrothersPack.exe",
+    "sha256": "f598b4684ffc187c4e3383c4f906e124db877d3e26c1b39aeedfc0299df3fb49",
+    "size": 8501248
   },
   "prism": {
     "version": "11.1.1",
