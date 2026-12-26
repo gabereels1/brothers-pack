@@ -1,9 +1,7 @@
 {
   "schema": 1,
-  "online": true,
-  "address": "stool-distance.na.e4mc.link",
-  "updated": "2026-12-26T17:17:45Z",
-  "host": "mac",
-  "world": "With Jaden",
-  "instance": "RLCraftPlus"
+  "online": false,
+  "address": "",
+  "updated": "2026-12-26T18:25:03Z",
+  "host": "mac"
 }
